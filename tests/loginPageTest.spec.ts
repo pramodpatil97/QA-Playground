@@ -28,7 +28,7 @@ test("empty username and password login to app",async({page})=>{
   await lp.loginToApp(data.emptyUsername,data.emptyPassword);
   await expect(lp.emptyFieldsError).toHaveText(data.emptyFieldsError);
 });
-test("empty password login to app",async({page})=>{
+test("empty pagit pull origin mainssword login to app",async({page})=>{
   await lp.loginToApp(data.username,data.emptyPassword);
   await expect(lp.emptyFieldsError).toHaveText(data.emptyFieldsError);
 });
