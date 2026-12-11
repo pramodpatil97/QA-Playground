@@ -1,0 +1,7 @@
+{
+"url" : "https://qaplayground.com/bank/login",
+"welecomeMessage":"Welcome back, Alex",
+"username" :"standard_user",
+"password" : "bank_sauce",
+"totalBalance": "$17,050.00"
+}

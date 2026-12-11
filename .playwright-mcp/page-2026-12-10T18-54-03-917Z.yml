@@ -1,0 +1,167 @@
+- generic [active] [ref=f1e1]:
+  - link "Skip to content" [ref=f1e226] [cursor=pointer]:
+    - /url: "#main-content"
+  - main [ref=f1e3]:
+    - generic [ref=f1e4]:
+      - generic [ref=f1e5]:
+        - link "SecureBank" [ref=f1e227] [cursor=pointer]:
+          - /url: /bank/dashboard
+        - generic [ref=f1e13]:
+          - link "Notifications — 2 unread" [ref=f1e228] [cursor=pointer]:
+            - /url: /bank/notifications
+            - generic [aria-hidden] [ref=f1e18]: "2"
+          - button "Logout" [ref=f1e229]
+      - generic [ref=f1e21]:
+        - navigation "Main navigation" [ref=f1e230]:
+          - generic [ref=f1e24]:
+            - paragraph [ref=f1e25]: Main
+            - navigation [ref=f1e26]:
+              - link "Dashboard" [ref=f1e231] [cursor=pointer]:
+                - /url: /bank/dashboard
+              - link "Accounts" [ref=f1e232] [cursor=pointer]:
+                - /url: /bank/accounts
+              - link "Transfer" [ref=f1e233] [cursor=pointer]:
+                - /url: /bank/transfer
+              - link "Send Money" [ref=f1e234] [cursor=pointer]:
+                - /url: /bank/send-money
+              - link "Bill Pay" [ref=f1e235] [cursor=pointer]:
+                - /url: /bank/bill-pay
+              - link "Transactions" [ref=f1e236] [cursor=pointer]:
+                - /url: /bank/transactions
+              - link "Apply Loan" [ref=f1e237] [cursor=pointer]:
+                - /url: /bank/apply-loan
+            - separator [ref=f1e63]
+            - paragraph [ref=f1e64]: Account
+            - navigation [ref=f1e65]:
+              - link "Notifications 2 unread notifications" [ref=f1e238] [cursor=pointer]:
+                - /url: /bank/notifications
+                - generic [ref=f1e70]: Notifications
+                - generic "2 unread notifications" [ref=f1e239]: "2"
+              - link "Profile" [ref=f1e240] [cursor=pointer]:
+                - /url: /bank/profile
+              - link "Test Cases" [ref=f1e241] [cursor=pointer]:
+                - /url: /bank/test-cases
+          - separator [ref=f1e82]
+          - generic [ref=f1e83]:
+            - generic [aria-hidden] [ref=f1e84]: ST
+            - generic [ref=f1e85]: standard_user
+        - main [ref=f1e86]:
+          - generic [ref=f1e270]:
+            - link "All Accounts" [ref=f1e271] [cursor=pointer]:
+              - /url: /bank/accounts
+            - generic [ref=f1e274]:
+              - generic [ref=f1e275]:
+                - generic [ref=f1e276]:
+                  - heading "Everyday Checking" [level=1] [ref=f1e277]
+                  - generic [ref=f1e278]: Checking
+                - paragraph [ref=f1e279]: "****4321"
+              - generic [ref=f1e280]:
+                - paragraph [ref=f1e281]: Current Balance
+                - paragraph [ref=f1e282]: $4,250.00
+            - generic "Transaction filters" [ref=f1e283]:
+              - generic [ref=f1e284]:
+                - generic [ref=f1e285]:
+                  - generic [ref=f1e286]: Search
+                  - textbox "Search" [ref=f1e291]:
+                    - /placeholder: Search description…
+                - generic [ref=f1e292]:
+                  - generic [ref=f1e293]: From
+                  - textbox "From" [ref=f1e294]
+                - generic [ref=f1e295]:
+                  - generic [ref=f1e296]: To
+                  - textbox "To" [ref=f1e297]
+                - generic [ref=f1e298]:
+                  - paragraph [ref=f1e299]: Type
+                  - group "Filter by transaction type" [ref=f1e300]:
+                    - button "All" [pressed] [ref=f1e301]
+                    - button "Credits" [ref=f1e302]
+                    - button "Debits" [ref=f1e303]
+            - table "Account transactions" [ref=f1e305]:
+              - rowgroup [ref=f1e306]:
+                - row [ref=f1e307]:
+                  - columnheader "Date" [ref=f1e308] [cursor=pointer]
+                  - columnheader "Description" [ref=f1e311]
+                  - columnheader "Category" [ref=f1e312]
+                  - columnheader "Amount ↕" [ref=f1e313] [cursor=pointer]
+                  - columnheader "Running Balance" [ref=f1e314]
+              - rowgroup [ref=f1e315]:
+                - row [ref=f1e316]:
+                  - cell [ref=f1e317]:
+                    - time [ref=f1e318]: Jun 22, 2026
+                  - cell "Direct Deposit — ACME Corp" [ref=f1e319]
+                  - cell "Income" [ref=f1e320]
+                  - cell "+$3,200.00" [ref=f1e322]
+                  - cell "$4,250.00" [ref=f1e323]
+                - row [ref=f1e324]:
+                  - cell [ref=f1e325]:
+                    - time [ref=f1e326]: Jun 21, 2026
+                  - cell "Whole Foods Market" [ref=f1e327]
+                  - cell "Groceries" [ref=f1e328]
+                  - cell "-$87.43" [ref=f1e330]
+                  - cell "$1,050.00" [ref=f1e331]
+                - row [ref=f1e332]:
+                  - cell [ref=f1e333]:
+                    - time [ref=f1e334]: Jun 20, 2026
+                  - cell "City Electric Co." [ref=f1e335]
+                  - cell "Utilities" [ref=f1e336]
+                  - cell "-$124.50" [ref=f1e338]
+                  - cell "$1,137.43" [ref=f1e339]
+                - row [ref=f1e340]:
+                  - cell [ref=f1e341]:
+                    - time [ref=f1e342]: Jun 19, 2026
+                  - cell "Amazon.com" [ref=f1e343]
+                  - cell "Shopping" [ref=f1e344]
+                  - cell "-$56.99" [ref=f1e346]
+                  - cell "$1,261.93" [ref=f1e347]
+                - row [ref=f1e348]:
+                  - cell [ref=f1e349]:
+                    - time [ref=f1e350]: Jun 18, 2026
+                  - cell "Uber" [ref=f1e351]
+                  - cell "Transport" [ref=f1e352]
+                  - cell "-$18.75" [ref=f1e354]
+                  - cell "$1,318.92" [ref=f1e355]
+                - row [ref=f1e356]:
+                  - cell [ref=f1e357]:
+                    - time [ref=f1e358]: Jun 17, 2026
+                  - cell "Blue Bottle Coffee" [ref=f1e359]
+                  - cell "Dining" [ref=f1e360]
+                  - cell "-$12.50" [ref=f1e362]
+                  - cell "$1,337.67" [ref=f1e363]
+                - row [ref=f1e364]:
+                  - cell [ref=f1e365]:
+                    - time [ref=f1e366]: Jun 16, 2026
+                  - cell "CVS Pharmacy" [ref=f1e367]
+                  - cell "Health" [ref=f1e368]
+                  - cell "-$34.20" [ref=f1e370]
+                  - cell "$1,350.17" [ref=f1e371]
+                - row [ref=f1e372]:
+                  - cell [ref=f1e373]:
+                    - time [ref=f1e374]: Jun 15, 2026
+                  - cell "Netflix Subscription" [ref=f1e375]
+                  - cell "Entertainment" [ref=f1e376]
+                  - cell "-$15.99" [ref=f1e378]
+                  - cell "$1,384.37" [ref=f1e379]
+                - row [ref=f1e380]:
+                  - cell [ref=f1e381]:
+                    - time [ref=f1e382]: Jun 14, 2026
+                  - cell "Transfer from Savings" [ref=f1e383]
+                  - cell "Transfer" [ref=f1e384]
+                  - cell "+$500.00" [ref=f1e386]
+                  - cell "$1,400.36" [ref=f1e387]
+                - row [ref=f1e388]:
+                  - cell [ref=f1e389]:
+                    - time [ref=f1e390]: Jun 13, 2026
+                  - cell "Safeway" [ref=f1e391]
+                  - cell "Groceries" [ref=f1e392]
+                  - cell "-$63.11" [ref=f1e394]
+                  - cell "$900.36" [ref=f1e395]
+            - navigation "Transaction pagination" [ref=f1e396]:
+              - paragraph [ref=f1e397]: Showing 1–10 of 12
+              - generic [ref=f1e398]:
+                - button "Previous page" [disabled]: ‹
+                - button "Go to page 1" [ref=f1e399]: "1"
+                - button "Go to page 2" [ref=f1e400]: "2"
+                - button "Next page" [ref=f1e401]: ›
+              - button "Download CSV" [ref=f1e402]
+  - alert [ref=f1e135]
+  - button "Send feedback or report an issue" [ref=f1e269] [cursor=pointer]

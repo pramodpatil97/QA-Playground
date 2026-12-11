@@ -1,0 +1,142 @@
+- generic [active] [ref=e1]:
+  - link "Skip to content" [ref=e2] [cursor=pointer]:
+    - /url: "#main-content"
+  - main [ref=e3]:
+    - generic [ref=e4]:
+      - generic [ref=e148]:
+        - link "SecureBank" [ref=e149] [cursor=pointer]:
+          - /url: /bank/dashboard
+        - generic [ref=e156]:
+          - link "Notifications — 2 unread" [ref=e157] [cursor=pointer]:
+            - /url: /bank/notifications
+            - generic [aria-hidden] [ref=e161]: "2"
+          - button "Logout" [ref=e162]
+      - generic [ref=e164]:
+        - navigation "Main navigation" [ref=e166]:
+          - generic [ref=e167]:
+            - paragraph [ref=e168]: Main
+            - navigation [ref=e169]:
+              - link "Dashboard" [ref=e170] [cursor=pointer]:
+                - /url: /bank/dashboard
+              - link "Accounts" [ref=e177] [cursor=pointer]:
+                - /url: /bank/accounts
+              - link "Transfer" [ref=e181] [cursor=pointer]:
+                - /url: /bank/transfer
+              - link "Send Money" [ref=e186] [cursor=pointer]:
+                - /url: /bank/send-money
+              - link "Bill Pay" [ref=e191] [cursor=pointer]:
+                - /url: /bank/bill-pay
+              - link "Transactions" [ref=e196] [cursor=pointer]:
+                - /url: /bank/transactions
+              - link "Apply Loan" [ref=e202] [cursor=pointer]:
+                - /url: /bank/apply-loan
+            - separator [ref=e206]
+            - paragraph [ref=e207]: Account
+            - navigation [ref=e208]:
+              - link "Notifications 2 unread notifications" [ref=e209] [cursor=pointer]:
+                - /url: /bank/notifications
+                - generic [ref=e213]: Notifications
+                - generic "2 unread notifications" [ref=e214]: "2"
+              - link "Profile" [ref=e215] [cursor=pointer]:
+                - /url: /bank/profile
+              - link "Test Cases" [ref=e220] [cursor=pointer]:
+                - /url: /bank/test-cases
+          - separator [ref=e225]
+          - generic [ref=e226]:
+            - generic [aria-hidden] [ref=e227]: ST
+            - generic [ref=e228]: standard_user
+        - main [ref=e229]:
+          - generic [ref=e230]:
+            - generic [ref=e231]:
+              - heading "Welcome back, Alex" [level=1] [ref=e232]
+              - paragraph [ref=e233]: Here's your financial overview.
+            - generic [ref=e234]:
+              - generic [ref=e235]:
+                - paragraph [ref=e241]: Total Net Worth
+                - paragraph [ref=e242]: $17,050.00
+                - paragraph [ref=e243]: Across 2 accounts
+              - generic [ref=e244]:
+                - paragraph [ref=e250]: Net Change
+                - paragraph [ref=e251]: +$0.00
+                - paragraph [ref=e252]: This month
+              - generic [ref=e253]:
+                - paragraph [ref=e259]: Income
+                - paragraph [ref=e260]: +$0.00
+                - paragraph [ref=e261]: This month
+              - generic [ref=e262]:
+                - paragraph [ref=e268]: Expenses
+                - paragraph [ref=e269]: "-$0.00"
+                - paragraph [ref=e270]: This month
+            - region "Quick actions" [ref=e272]:
+              - heading "Quick Actions" [level=2] [ref=e273]
+              - generic [ref=e274]:
+                - link [ref=e275] [cursor=pointer]:
+                  - /url: /bank/transfer
+                  - generic [ref=e280]:
+                    - paragraph [ref=e281]: Transfer Money
+                    - paragraph [ref=e282]: Move funds between your accounts
+                - link [ref=e283] [cursor=pointer]:
+                  - /url: /bank/send-money
+                  - generic [ref=e288]:
+                    - paragraph [ref=e289]: Send Money
+                    - paragraph [ref=e290]: Pay someone externally
+                - link [ref=e291] [cursor=pointer]:
+                  - /url: /bank/bill-pay
+                  - generic [ref=e296]:
+                    - paragraph [ref=e297]: Pay a Bill
+                    - paragraph [ref=e298]: Pay utilities and services
+                - link [ref=e299] [cursor=pointer]:
+                  - /url: /bank/apply-loan
+                  - generic [ref=e303]:
+                    - paragraph [ref=e304]: Apply for Loan
+                    - paragraph [ref=e305]: Personal, auto, home & more
+                - link [ref=e306] [cursor=pointer]:
+                  - /url: /bank/transactions
+                  - generic [ref=e312]:
+                    - paragraph [ref=e313]: Transactions
+                    - paragraph [ref=e314]: View all account activity
+            - separator [ref=e315]
+            - region "Recent transactions" [ref=e316]:
+              - generic [ref=e317]:
+                - heading "Recent Transactions" [level=2] [ref=e318]
+                - button "View all" [ref=e319] [cursor=pointer]
+              - table "Recent transactions" [ref=e321]:
+                - rowgroup [ref=e322]:
+                  - row [ref=e323]:
+                    - columnheader "Date" [ref=e324]
+                    - columnheader "Description" [ref=e325]
+                    - columnheader "Category" [ref=e326]
+                    - columnheader "Amount" [ref=e327]
+                - rowgroup [ref=e328]:
+                  - row [ref=e329]:
+                    - cell [ref=e330]:
+                      - time [ref=e331]: Jun 22, 2026
+                    - cell "Direct Deposit — ACME Corp" [ref=e332]
+                    - cell "Income" [ref=e333]
+                    - cell "Transaction amount $3,200.00" [ref=e335]: +$3,200.00
+                  - row [ref=e336]:
+                    - cell [ref=e337]:
+                      - time [ref=e338]: Jun 21, 2026
+                    - cell "Whole Foods Market" [ref=e339]
+                    - cell "Groceries" [ref=e340]
+                    - cell "Transaction amount -$87.43" [ref=e342]: "-$87.43"
+                  - row [ref=e343]:
+                    - cell [ref=e344]:
+                      - time [ref=e345]: Jun 20, 2026
+                    - cell "City Electric Co." [ref=e346]
+                    - cell "Utilities" [ref=e347]
+                    - cell "Transaction amount -$124.50" [ref=e349]: "-$124.50"
+                  - row [ref=e350]:
+                    - cell [ref=e351]:
+                      - time [ref=e352]: Jun 19, 2026
+                    - cell "Amazon.com" [ref=e353]
+                    - cell "Shopping" [ref=e354]
+                    - cell "Transaction amount -$56.99" [ref=e356]: "-$56.99"
+                  - row [ref=e357]:
+                    - cell [ref=e358]:
+                      - time [ref=e359]: Jun 18, 2026
+                    - cell "Uber" [ref=e360]
+                    - cell "Transport" [ref=e361]
+                    - cell "Transaction amount -$18.75" [ref=e363]: "-$18.75"
+  - alert [ref=e144]
+  - button "Send feedback or report an issue" [ref=e145] [cursor=pointer]

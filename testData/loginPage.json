@@ -1,0 +1,12 @@
+{
+"url" : "https://qaplayground.com/bank/login",
+"username" :"standard_user",
+"password" : "bank_sauce",
+"emptyUsername" :"",
+"emptyPassword" : "",
+"invalidUser":"standard",
+"lockedUsername":"locked_user",
+"lockedUserError":"Your account has been suspended. Please contact support.",
+"invalidUserError":"The username or password you entered is incorrect.",
+"emptyFieldsError":"Please enter your username."
+}

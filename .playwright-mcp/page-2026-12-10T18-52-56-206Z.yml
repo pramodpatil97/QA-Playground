@@ -1,0 +1,89 @@
+- generic [active] [ref=f1e1]:
+  - link "Skip to content" [ref=f1e2] [cursor=pointer]:
+    - /url: "#main-content"
+  - main [ref=f1e3]:
+    - generic [ref=f1e4]:
+      - generic [ref=f1e5]:
+        - link "SecureBank" [ref=f1e6] [cursor=pointer]:
+          - /url: /bank/dashboard
+        - generic [ref=f1e13]:
+          - link "Notifications — 2 unread" [ref=f1e14] [cursor=pointer]:
+            - /url: /bank/notifications
+            - generic [aria-hidden] [ref=f1e18]: "2"
+          - button "Logout" [ref=f1e19]
+      - generic [ref=f1e21]:
+        - navigation "Main navigation" [ref=f1e23]:
+          - generic [ref=f1e24]:
+            - paragraph [ref=f1e25]: Main
+            - navigation [ref=f1e26]:
+              - link "Dashboard" [ref=f1e27] [cursor=pointer]:
+                - /url: /bank/dashboard
+              - link "Accounts" [ref=f1e34] [cursor=pointer]:
+                - /url: /bank/accounts
+              - link "Transfer" [ref=f1e38] [cursor=pointer]:
+                - /url: /bank/transfer
+              - link "Send Money" [ref=f1e43] [cursor=pointer]:
+                - /url: /bank/send-money
+              - link "Bill Pay" [ref=f1e48] [cursor=pointer]:
+                - /url: /bank/bill-pay
+              - link "Transactions" [ref=f1e53] [cursor=pointer]:
+                - /url: /bank/transactions
+              - link "Apply Loan" [ref=f1e59] [cursor=pointer]:
+                - /url: /bank/apply-loan
+            - separator [ref=f1e63]
+            - paragraph [ref=f1e64]: Account
+            - navigation [ref=f1e65]:
+              - link "Notifications 2 unread notifications" [ref=f1e66] [cursor=pointer]:
+                - /url: /bank/notifications
+                - generic [ref=f1e70]: Notifications
+                - generic "2 unread notifications" [ref=f1e71]: "2"
+              - link "Profile" [ref=f1e72] [cursor=pointer]:
+                - /url: /bank/profile
+              - link "Test Cases" [ref=f1e77] [cursor=pointer]:
+                - /url: /bank/test-cases
+          - separator [ref=f1e82]
+          - generic [ref=f1e83]:
+            - generic [aria-hidden] [ref=f1e84]: ST
+            - generic [ref=f1e85]: standard_user
+        - main [ref=f1e86]:
+          - generic [ref=f1e87]:
+            - generic [ref=f1e88]:
+              - generic [ref=f1e89]:
+                - heading "My Accounts" [level=1] [ref=f1e90]
+                - paragraph [ref=f1e91]: Manage your accounts and view transaction history.
+              - button "Add Account" [ref=f1e92]
+            - table "Accounts" [ref=f1e94]:
+              - rowgroup [ref=f1e95]:
+                - row [ref=f1e96]:
+                  - columnheader "Account" [ref=f1e97]
+                  - columnheader "Type" [ref=f1e98]
+                  - columnheader "Balance" [ref=f1e99]
+                  - columnheader "Status" [ref=f1e100]
+                  - columnheader "Actions" [ref=f1e101]
+              - rowgroup [ref=f1e102]:
+                - row [ref=f1e103]:
+                  - cell [ref=f1e104]:
+                    - paragraph [ref=f1e105]: Everyday Checking
+                    - paragraph [ref=f1e106]: "****4321"
+                  - cell "Checking" [ref=f1e107]
+                  - cell "$4,250.00" [ref=f1e109]
+                  - cell "Active" [ref=f1e110]
+                  - cell [ref=f1e111]:
+                    - generic [ref=f1e112]:
+                      - button "View" [ref=f1e113] [cursor=pointer]
+                      - button "Edit Everyday Checking" [ref=f1e114]
+                      - button "Delete Everyday Checking" [ref=f1e115]
+                - row [ref=f1e119]:
+                  - cell [ref=f1e120]:
+                    - paragraph [ref=f1e121]: High-Yield Savings
+                    - paragraph [ref=f1e122]: "****8765"
+                  - cell "Savings" [ref=f1e123]
+                  - cell "$12,800.00" [ref=f1e125]
+                  - cell "Active" [ref=f1e126]
+                  - cell [ref=f1e127]:
+                    - generic [ref=f1e128]:
+                      - button "View" [ref=f1e129] [cursor=pointer]
+                      - button "Edit High-Yield Savings" [ref=f1e130]
+                      - button "Delete High-Yield Savings" [ref=f1e131]
+  - alert [ref=f1e135]
+  - button "Send feedback or report an issue" [ref=f1e136] [cursor=pointer]

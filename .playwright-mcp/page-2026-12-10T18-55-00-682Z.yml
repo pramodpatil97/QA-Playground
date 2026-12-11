@@ -1,0 +1,96 @@
+- generic [ref=f2e1]:
+  - link "Skip to content" [ref=f2e287] [cursor=pointer]:
+    - /url: "#main-content"
+  - main [ref=f2e3]:
+    - generic [ref=f2e32]:
+      - generic [ref=f2e33]:
+        - link "SecureBank" [ref=f2e288] [cursor=pointer]:
+          - /url: /bank/dashboard
+        - generic [ref=f2e41]:
+          - link "Notifications — 2 unread" [ref=f2e289] [cursor=pointer]:
+            - /url: /bank/notifications
+            - generic [aria-hidden] [ref=f2e46]: "2"
+          - button "Logout" [ref=f2e290]
+      - generic [ref=f2e6]:
+        - navigation "Main navigation" [ref=f2e291]:
+          - generic [ref=f2e50]:
+            - paragraph [ref=f2e51]: Main
+            - navigation [ref=f2e52]:
+              - link "Dashboard" [ref=f2e292] [cursor=pointer]:
+                - /url: /bank/dashboard
+              - link "Accounts" [ref=f2e293] [cursor=pointer]:
+                - /url: /bank/accounts
+              - link "Transfer" [ref=f2e294] [cursor=pointer]:
+                - /url: /bank/transfer
+              - link "Send Money" [ref=f2e295] [cursor=pointer]:
+                - /url: /bank/send-money
+              - link "Bill Pay" [ref=f2e296] [cursor=pointer]:
+                - /url: /bank/bill-pay
+              - link "Transactions" [ref=f2e297] [cursor=pointer]:
+                - /url: /bank/transactions
+              - link "Apply Loan" [ref=f2e298] [cursor=pointer]:
+                - /url: /bank/apply-loan
+            - separator [ref=f2e89]
+            - paragraph [ref=f2e90]: Account
+            - navigation [ref=f2e91]:
+              - link "Notifications 2 unread notifications" [ref=f2e299] [cursor=pointer]:
+                - /url: /bank/notifications
+                - generic [ref=f2e96]: Notifications
+                - generic "2 unread notifications" [ref=f2e300]: "2"
+              - link "Profile" [ref=f2e301] [cursor=pointer]:
+                - /url: /bank/profile
+              - link "Test Cases" [ref=f2e302] [cursor=pointer]:
+                - /url: /bank/test-cases
+          - separator [ref=f2e108]
+          - generic [ref=f2e109]:
+            - generic [aria-hidden] [ref=f2e110]: ST
+            - generic [ref=f2e111]: standard_user
+        - main [ref=f2e112]:
+          - generic [ref=f2e113]:
+            - generic [ref=f2e114]:
+              - generic [ref=f2e115]:
+                - heading "My Accounts" [level=1] [ref=f2e303]
+                - paragraph [ref=f2e117]: Manage your accounts and view transaction history.
+              - button "Add Account" [ref=f2e304]
+            - table "Accounts" [ref=f2e305]:
+              - rowgroup [ref=f2e121]:
+                - row [ref=f2e306]:
+                  - columnheader "Account" [ref=f2e307]
+                  - columnheader "Type" [ref=f2e308]
+                  - columnheader "Balance" [ref=f2e309]
+                  - columnheader "Status" [ref=f2e310]
+                  - columnheader "Actions" [ref=f2e311]
+              - rowgroup [ref=f2e128]:
+                - row [ref=f2e312]:
+                  - cell [ref=f2e313]:
+                    - paragraph [ref=f2e17]: Everyday Checking
+                    - paragraph [ref=f2e18]: "****4321"
+                  - cell "Checking" [ref=f2e314]
+                  - cell "$4,250.00" [ref=f2e315]
+                  - cell "Active" [ref=f2e316]
+                  - cell [ref=f2e317]:
+                    - generic [ref=f2e24]:
+                      - button "View" [ref=f2e318] [cursor=pointer]
+                      - button "Edit Everyday Checking" [ref=f2e319]
+                      - button "Delete Everyday Checking" [ref=f2e320]
+                - row [ref=f2e321]:
+                  - cell [ref=f2e322]:
+                    - paragraph [ref=f2e140]: High-Yield Savings
+                    - paragraph [ref=f2e141]: "****8765"
+                  - cell "Savings" [ref=f2e323]
+                  - cell "$12,800.00" [ref=f2e324]
+                  - cell "Active" [ref=f2e325]
+                  - cell [ref=f2e326]:
+                    - generic [ref=f2e147]:
+                      - button "View" [ref=f2e327] [cursor=pointer]
+                      - button "Edit High-Yield Savings" [ref=f2e328]
+                      - button "Delete High-Yield Savings" [ref=f2e329]
+  - alert [ref=f2e154]
+  - button "Send feedback or report an issue" [ref=f2e330] [cursor=pointer]
+  - dialog "Delete Account" [ref=f2e275]:
+    - heading "Delete Account" [level=2] [ref=f2e277]
+    - paragraph [ref=f2e280]: Are you sure you want to delete ? This will also remove its transaction history. This action cannot be undone.
+    - generic [ref=f2e281]:
+      - button "Cancel" [active] [ref=f2e282]
+      - button "Delete Account" [ref=f2e283]
+    - button "Close" [ref=f2e284]

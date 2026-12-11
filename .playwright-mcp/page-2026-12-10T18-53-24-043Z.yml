@@ -1,0 +1,129 @@
+- generic [ref=f1e1]:
+  - link [aria-hidden] [ref=f1e139] [cursor=pointer]:
+    - /url: "#main-content"
+    - text: Skip to content
+  - main [aria-hidden] [ref=f1e3]:
+    - generic [ref=f1e4]:
+      - generic [ref=f1e5]:
+        - link [ref=f1e140] [cursor=pointer]:
+          - /url: /bank/dashboard
+          - generic [ref=f1e12]: SecureBank
+        - generic [ref=f1e13]:
+          - link [ref=f1e141] [cursor=pointer]:
+            - /url: /bank/notifications
+            - generic [aria-hidden] [ref=f1e18]: "2"
+          - button [ref=f1e142]:
+            - generic [ref=f1e20]: Logout
+      - generic [ref=f1e21]:
+        - navigation [ref=f1e143]:
+          - generic [ref=f1e24]:
+            - paragraph [ref=f1e25]: Main
+            - navigation [ref=f1e26]:
+              - link [ref=f1e144] [cursor=pointer]:
+                - /url: /bank/dashboard
+                - generic [ref=f1e33]: Dashboard
+              - link [ref=f1e145] [cursor=pointer]:
+                - /url: /bank/accounts
+                - generic [ref=f1e37]: Accounts
+              - link [ref=f1e146] [cursor=pointer]:
+                - /url: /bank/transfer
+                - generic [ref=f1e42]: Transfer
+              - link [ref=f1e147] [cursor=pointer]:
+                - /url: /bank/send-money
+                - generic [ref=f1e47]: Send Money
+              - link [ref=f1e148] [cursor=pointer]:
+                - /url: /bank/bill-pay
+                - generic [ref=f1e52]: Bill Pay
+              - link [ref=f1e149] [cursor=pointer]:
+                - /url: /bank/transactions
+                - generic [ref=f1e58]: Transactions
+              - link [ref=f1e150] [cursor=pointer]:
+                - /url: /bank/apply-loan
+                - generic [ref=f1e62]: Apply Loan
+            - separator [ref=f1e63]
+            - paragraph [ref=f1e64]: Account
+            - navigation [ref=f1e65]:
+              - link [ref=f1e151] [cursor=pointer]:
+                - /url: /bank/notifications
+                - generic [ref=f1e70]: Notifications
+                - generic [ref=f1e152]: "2"
+              - link [ref=f1e153] [cursor=pointer]:
+                - /url: /bank/profile
+                - generic [ref=f1e76]: Profile
+              - link [ref=f1e154] [cursor=pointer]:
+                - /url: /bank/test-cases
+                - generic [ref=f1e81]: Test Cases
+          - separator [ref=f1e82]
+          - generic [ref=f1e83]:
+            - generic [aria-hidden] [ref=f1e84]: ST
+            - generic [ref=f1e85]: standard_user
+        - main [ref=f1e86]:
+          - generic [ref=f1e87]:
+            - generic [ref=f1e88]:
+              - generic [ref=f1e89]:
+                - heading [level=1] [ref=f1e155]: My Accounts
+                - paragraph [ref=f1e91]: Manage your accounts and view transaction history.
+              - button [ref=f1e156]: Add Account
+            - table [ref=f1e157]:
+              - rowgroup [ref=f1e95]:
+                - row [ref=f1e158]:
+                  - columnheader [ref=f1e159]: Account
+                  - columnheader [ref=f1e160]: Type
+                  - columnheader [ref=f1e161]: Balance
+                  - columnheader [ref=f1e162]: Status
+                  - columnheader [ref=f1e163]: Actions
+              - rowgroup [ref=f1e102]:
+                - row [ref=f1e164]:
+                  - cell [ref=f1e165]:
+                    - paragraph [ref=f1e105]: Everyday Checking
+                    - paragraph [ref=f1e106]: "****4321"
+                  - cell [ref=f1e166]:
+                    - generic [ref=f1e108]: Checking
+                  - cell [ref=f1e167]: $4,250.00
+                  - cell [ref=f1e168]: Active
+                  - cell [ref=f1e169]:
+                    - generic [ref=f1e112]:
+                      - button [ref=f1e170] [cursor=pointer]: View
+                      - button [ref=f1e171]
+                      - button [ref=f1e172]
+                - row [ref=f1e173]:
+                  - cell [ref=f1e174]:
+                    - paragraph [ref=f1e121]: High-Yield Savings
+                    - paragraph [ref=f1e122]: "****8765"
+                  - cell [ref=f1e175]:
+                    - generic [ref=f1e124]: Savings
+                  - cell [ref=f1e176]: $12,800.00
+                  - cell [ref=f1e177]: Active
+                  - cell [ref=f1e178]:
+                    - generic [ref=f1e128]:
+                      - button [ref=f1e179] [cursor=pointer]: View
+                      - button [ref=f1e180]
+                      - button [ref=f1e181]
+  - alert [ref=f1e135]
+  - button [aria-hidden] [ref=f1e182] [cursor=pointer]
+  - dialog "Add New Account" [ref=f1e186]:
+    - heading "Add New Account" [level=2] [ref=f1e188]
+    - form "Account form" [ref=f1e189]:
+      - generic [ref=f1e190]:
+        - generic [ref=f1e191]: Account Name
+        - textbox "Account Name" [ref=f1e192]:
+          - /placeholder: e.g. Everyday Checking
+      - generic [ref=f1e193]:
+        - generic [ref=f1e194]: Account Type
+        - combobox "Account Type" [active] [ref=f1e195]:
+          - generic [ref=f1e196]: Select type
+          - img [aria-hidden]: ▼
+        - textbox [aria-hidden] [ref=f1e197]
+      - generic [ref=f1e198]:
+        - generic [ref=f1e199]: Starting Balance
+        - generic [ref=f1e200]:
+          - generic [ref=f1e201]: $
+          - spinbutton "0.00" [ref=f1e202]
+      - generic [ref=f1e203]:
+        - checkbox "I accept the terms and conditions" [ref=f1e204]
+        - checkbox [aria-hidden] [ref=f1e205]
+        - generic [ref=f1e206] [cursor=pointer]: I accept the terms and conditions
+    - generic [ref=f1e207]:
+      - button "Cancel" [ref=f1e208]
+      - button "Add Account" [ref=f1e209]
+    - button "Close" [ref=f1e210]
