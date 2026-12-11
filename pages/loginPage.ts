@@ -8,6 +8,7 @@ export class loginPage{
     logout:Locator
     loginErrorMsg:Locator
     emptyFieldsError:Locator
+    emptyPasswordError:Locator
 
     constructor(page:Page){
         this.page=page
@@ -17,6 +18,7 @@ export class loginPage{
         this.logout=this.page.getByText("Logout")
         this.loginErrorMsg=this.page.getByTestId("login-error-message")
         this.emptyFieldsError=this.page.getByText("Please enter your username.")
+        this.emptyPasswordError=this.page.getByText("Please enter your password.")
     }
 
 async navigateToUrl(url:string){

@@ -8,5 +8,6 @@
 "lockedUsername":"locked_user",
 "lockedUserError":"Your account has been suspended. Please contact support.",
 "invalidUserError":"The username or password you entered is incorrect.",
-"emptyFieldsError":"Please enter your username."
+"emptyFieldsError":"Please enter your username.",
+"emptyPasswordError":"Please enter your password."
 }
