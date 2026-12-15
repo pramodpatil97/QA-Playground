@@ -166,11 +166,11 @@ test.describe("Accounts page", () => {
 
     await accountPage.goToNextTransactionPage();
     await expect(accountPage.paginationSummary).toHaveText(
-      "Showing 11–12 of 12",
+      "Showing 11-12 of 12",
     );
     await accountPage.goToPreviousTransactionPage();
     await expect(accountPage.paginationSummary).toHaveText(
-      "Showing 1–10 of 12",
+      "Showing 1-10 of 12",
     );
 
     const download = await accountPage.downloadTransactionsCsv();

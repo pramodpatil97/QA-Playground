@@ -3,7 +3,10 @@ import { Locator,Page } from "@playwright/test";
 export class dashboardPage{
     page:Page
     welcomeMsg:Locator 
-    themeChange:Locator
+    themeChangeToDark:Locator
+    themeChangeToLight:Locator
+    darkThemeOnPage:Locator
+    lightThemeOnPage:Locator
     netWorth:Locator
     netChange:Locator
     monthlyincome:Locator
@@ -14,9 +17,12 @@ export class dashboardPage{
     logout:Locator
 
     constructor(page:Page){
-        this.page=page
+        this.page=page 
         this.welcomeMsg=this.page.getByTestId('dashboard-welcome-message')
-        this.themeChange=this.page.getByTitle('Switch to dark mode')
+        this.themeChangeToDark=this.page.getByTitle('Switch to dark mode')
+        this.themeChangeToLight=this.page.getByTitle('Switch to light mode')
+        this.lightThemeOnPage=this.page.getByTitle('Switch to dark mode')
+        this.darkThemeOnPage=this.page.getByTitle('Switch to light mode')
         this.netWorth=this.page.getByTestId('stat-card-net-worth-value')
         this.netChange=this.page.getByTestId('stat-card-value')
         this.monthlyincome=this.page.getByLabel('Monthly income amount')
@@ -28,5 +34,14 @@ export class dashboardPage{
     }
  async verifyDashboardPage(){
    const welcomeText = await this.welcomeMsg
+ }
+ async clickOnThemeChangeToDark(){
+    await this.themeChangeToDark.click()
+ }
+ async clickOnThemeChangeToLight(){
+    await this.themeChangeToLight.click()
+ }
+ async clickOnLogout(){
+    await this.logout.click()
  }
 }

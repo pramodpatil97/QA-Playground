@@ -17,3 +17,13 @@ test('Verify Dashboard page',async({page})=>{
 test("Verify Total Balance Display",async({page})=>{
 await expect(dp.netWorth).toHaveText(data.totalBalance)
 })
+test("Verify Theme Change",async({page})=>{
+    await dp.clickOnThemeChangeToDark()
+    await expect(dp.darkThemeOnPage).toHaveAttribute('title',data.darkThemeOnPage)
+    await dp.clickOnThemeChangeToLight()
+    await expect(dp.lightThemeOnPage).toHaveAttribute('title',data.lightThemeOnPage)
+})
+test("Verify Logout",async({page})=>{
+    await dp.clickOnLogout()
+    await expect(lp.submit).toBeVisible()
+})
